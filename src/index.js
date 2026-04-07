@@ -17,12 +17,7 @@ root.render(
         <HeaderBar />
       </Header>
       <Layout>
-        <Content style={{ 
-          padding: '24px',
-          '@media screen and (max-width: 768px)': {
-            padding: '12px'
-          }
-        }}>
+        <Content className="main-content-area">
           <App />
         </Content>
       </Layout>
